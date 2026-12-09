@@ -1,1 +1,1 @@
-The purpose of this project is to have working samples of the best practices to be followed and traps to be avoided while designing a Spring Boot Service. 
+The purpose of this project is to provide working examples of best practices for creating a Spring Boot Service, along with common mistakes to avoid. 
